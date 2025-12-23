@@ -6,9 +6,7 @@ I hacked this together at the last minute for IINA Advance 1.3. It was meant to 
 
 Comments welcome, but use at your own risk.
 
-### Description
-
-(Just found a major issue after writing this: it currently doesn't work when playing videos in 2 different windows. Looks like they are interfering with each other You may actually see static noise.)
+### Pros and cons
 
 When everything is properly set up, and `Enable thumbfast integration` is checked, IINA Advance will stop generating its own thumbnails, and will instead rely on `thumbfast.lua` to generate them. It will then direct the script to display them with the same behavior & positioning as it would with its own thumbnails.
 
